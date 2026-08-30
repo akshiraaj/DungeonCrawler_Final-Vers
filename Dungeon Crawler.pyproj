@@ -1,0 +1,176 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>343eb753-b73e-4b07-828f-8d6517dc0ea5</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>main.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>Dungeon Crawler</Name>
+    <RootNamespace>Dungeon Crawler</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="button.py" />
+    <Compile Include="character1_4.py" />
+    <Compile Include="character.py" />
+    <Compile Include="constants.py" />
+    <Compile Include="Dungeon_Crawler.py" />
+    <Compile Include="items.py" />
+    <Compile Include="main.py" />
+    <Compile Include="practice1_4.py" />
+    <Compile Include="practice1_4v2.py" />
+    <Compile Include="Practice1_5.py" />
+    <Compile Include="weapon.py" />
+    <Compile Include="world.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="assets\" />
+    <Folder Include="assets\audio\" />
+    <Folder Include="assets\fonts\" />
+    <Folder Include="assets\images\" />
+    <Folder Include="assets\images\buttons\" />
+    <Folder Include="assets\images\characters\" />
+    <Folder Include="assets\images\characters\big_demon\" />
+    <Folder Include="assets\images\characters\big_demon\idle\" />
+    <Folder Include="assets\images\characters\big_demon\run\" />
+    <Folder Include="assets\images\characters\elf\" />
+    <Folder Include="assets\images\characters\elf\idle\" />
+    <Folder Include="assets\images\characters\elf\run\" />
+    <Folder Include="assets\images\characters\goblin\" />
+    <Folder Include="assets\images\characters\goblin\idle\" />
+    <Folder Include="assets\images\characters\goblin\run\" />
+    <Folder Include="assets\images\characters\imp\" />
+    <Folder Include="assets\images\characters\imp\idle\" />
+    <Folder Include="assets\images\characters\imp\run\" />
+    <Folder Include="assets\images\characters\muddy\" />
+    <Folder Include="assets\images\characters\muddy\idle\" />
+    <Folder Include="assets\images\characters\muddy\run\" />
+    <Folder Include="assets\images\characters\skeleton\" />
+    <Folder Include="assets\images\characters\skeleton\idle\" />
+    <Folder Include="assets\images\characters\skeleton\run\" />
+    <Folder Include="assets\images\characters\tiny_zombie\" />
+    <Folder Include="assets\images\characters\tiny_zombie\idle\" />
+    <Folder Include="assets\images\characters\tiny_zombie\run\" />
+    <Folder Include="assets\images\items\" />
+    <Folder Include="assets\images\tiles\" />
+    <Folder Include="assets\images\weapons\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\audio\arrow_hit.wav" />
+    <Content Include="assets\audio\arrow_shot.mp3" />
+    <Content Include="assets\audio\coin.wav" />
+    <Content Include="assets\audio\heal.wav" />
+    <Content Include="assets\audio\music.wav" />
+    <Content Include="assets\fonts\AtariClassic.ttf" />
+    <Content Include="assets\images\buttons\button_exit.png" />
+    <Content Include="assets\images\buttons\button_restart.png" />
+    <Content Include="assets\images\buttons\button_resume.png" />
+    <Content Include="assets\images\buttons\button_start.png" />
+    <Content Include="assets\images\characters\big_demon\idle\0.png" />
+    <Content Include="assets\images\characters\big_demon\idle\1.png" />
+    <Content Include="assets\images\characters\big_demon\idle\2.png" />
+    <Content Include="assets\images\characters\big_demon\idle\3.png" />
+    <Content Include="assets\images\characters\big_demon\run\0.png" />
+    <Content Include="assets\images\characters\big_demon\run\1.png" />
+    <Content Include="assets\images\characters\big_demon\run\2.png" />
+    <Content Include="assets\images\characters\big_demon\run\3.png" />
+    <Content Include="assets\images\characters\elf\idle\0.png" />
+    <Content Include="assets\images\characters\elf\idle\1.png" />
+    <Content Include="assets\images\characters\elf\idle\2.png" />
+    <Content Include="assets\images\characters\elf\idle\3.png" />
+    <Content Include="assets\images\characters\elf\run\0.png" />
+    <Content Include="assets\images\characters\elf\run\1.png" />
+    <Content Include="assets\images\characters\elf\run\2.png" />
+    <Content Include="assets\images\characters\elf\run\3.png" />
+    <Content Include="assets\images\characters\goblin\idle\0.png" />
+    <Content Include="assets\images\characters\goblin\idle\1.png" />
+    <Content Include="assets\images\characters\goblin\idle\2.png" />
+    <Content Include="assets\images\characters\goblin\idle\3.png" />
+    <Content Include="assets\images\characters\goblin\run\0.png" />
+    <Content Include="assets\images\characters\goblin\run\1.png" />
+    <Content Include="assets\images\characters\goblin\run\2.png" />
+    <Content Include="assets\images\characters\goblin\run\3.png" />
+    <Content Include="assets\images\characters\imp\idle\0.png" />
+    <Content Include="assets\images\characters\imp\idle\1.png" />
+    <Content Include="assets\images\characters\imp\idle\2.png" />
+    <Content Include="assets\images\characters\imp\idle\3.png" />
+    <Content Include="assets\images\characters\imp\run\0.png" />
+    <Content Include="assets\images\characters\imp\run\1.png" />
+    <Content Include="assets\images\characters\imp\run\2.png" />
+    <Content Include="assets\images\characters\imp\run\3.png" />
+    <Content Include="assets\images\characters\muddy\idle\0.png" />
+    <Content Include="assets\images\characters\muddy\idle\1.png" />
+    <Content Include="assets\images\characters\muddy\idle\2.png" />
+    <Content Include="assets\images\characters\muddy\idle\3.png" />
+    <Content Include="assets\images\characters\muddy\run\0.png" />
+    <Content Include="assets\images\characters\muddy\run\1.png" />
+    <Content Include="assets\images\characters\muddy\run\2.png" />
+    <Content Include="assets\images\characters\muddy\run\3.png" />
+    <Content Include="assets\images\characters\skeleton\idle\0 - Copy.png" />
+    <Content Include="assets\images\characters\skeleton\idle\0.png" />
+    <Content Include="assets\images\characters\skeleton\idle\1.png" />
+    <Content Include="assets\images\characters\skeleton\idle\2.png" />
+    <Content Include="assets\images\characters\skeleton\idle\3.png" />
+    <Content Include="assets\images\characters\skeleton\run\0.png" />
+    <Content Include="assets\images\characters\skeleton\run\1.png" />
+    <Content Include="assets\images\characters\skeleton\run\2.png" />
+    <Content Include="assets\images\characters\skeleton\run\3.png" />
+    <Content Include="assets\images\characters\tiny_zombie\idle\0.png" />
+    <Content Include="assets\images\characters\tiny_zombie\idle\1.png" />
+    <Content Include="assets\images\characters\tiny_zombie\idle\2.png" />
+    <Content Include="assets\images\characters\tiny_zombie\idle\3.png" />
+    <Content Include="assets\images\characters\tiny_zombie\run\0.png" />
+    <Content Include="assets\images\characters\tiny_zombie\run\1.png" />
+    <Content Include="assets\images\characters\tiny_zombie\run\2.png" />
+    <Content Include="assets\images\characters\tiny_zombie\run\3.png" />
+    <Content Include="assets\images\items\coin_f0.png" />
+    <Content Include="assets\images\items\coin_f1.png" />
+    <Content Include="assets\images\items\coin_f2.png" />
+    <Content Include="assets\images\items\coin_f3.png" />
+    <Content Include="assets\images\items\heart_empty.png" />
+    <Content Include="assets\images\items\heart_full.png" />
+    <Content Include="assets\images\items\heart_half.png" />
+    <Content Include="assets\images\items\potion_red.png" />
+    <Content Include="assets\images\tiles\0.png" />
+    <Content Include="assets\images\tiles\1.png" />
+    <Content Include="assets\images\tiles\10.png" />
+    <Content Include="assets\images\tiles\11.png" />
+    <Content Include="assets\images\tiles\12.png" />
+    <Content Include="assets\images\tiles\13.png" />
+    <Content Include="assets\images\tiles\14.png" />
+    <Content Include="assets\images\tiles\15.png" />
+    <Content Include="assets\images\tiles\16.png" />
+    <Content Include="assets\images\tiles\17.png" />
+    <Content Include="assets\images\tiles\2.png" />
+    <Content Include="assets\images\tiles\3.png" />
+    <Content Include="assets\images\tiles\4.png" />
+    <Content Include="assets\images\tiles\5.png" />
+    <Content Include="assets\images\tiles\6.png" />
+    <Content Include="assets\images\tiles\7.png" />
+    <Content Include="assets\images\tiles\8.png" />
+    <Content Include="assets\images\tiles\9.png" />
+    <Content Include="assets\images\weapons\arrow.png" />
+    <Content Include="assets\images\weapons\bow.png" />
+    <Content Include="assets\images\weapons\fireball.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
